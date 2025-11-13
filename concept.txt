@@ -1,0 +1,12 @@
+		Cricket Data
+
+My project is called Cricket Player Performance Analysis.
+
+I used Python,Pandas,Matplotlib,and Seaborn libraries to clean and analyze the data.
+
+  *  First, I imported the dataset and checked for missing values.
+  *  Then , I analyzed the player's batting strike rate,batting average,and career length.
+  * I created a histogram to show the distribution of batting strike rates.
+  * I also made a scatter plot to compare career length vs batting average,
+	which helped me see that players with longer careers usually have more consistent averages.
+  * The main goal of my project was to visualize player performance and find useful insights from the data.
